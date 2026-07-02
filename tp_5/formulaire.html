@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tp5</title>
+</head>
+<body>
+   
+   
+    <form action="../serveur.php" method="post">
+<fieldset>
+  <legend>information personnelle</legend >
+        <label for="nom">Nom:</label>
+        <input type="text" id="nom" name="nom" required><br><br>
+
+        <label for="prenom">Prenom:</label>
+        <input type="text" id="prenom" name="prenom" required><br><br>
+
+
+        <label for="sexe">Sexe:</label>
+        <input type="radio" id="masculin" name="sexe" value="masculin" required>
+        <label for="masculin">Masculin</label>
+        <input type="radio" id="feminin" name="sexe" value="feminin" required>
+        <label for="feminin">Féminin</label><br><br>
+
+        <label for="Date de naissance">Date de naissance:</label>
+        <input type="date" id="Date de naissance" name="Date de naissance" required><br><br>
+
+        <label for="Nationalité">Nationalité:</label>
+        <select id="Nationalité" name="Nationalité" required>
+            <option value="">Sélectionnez</option>
+            <option value="Marocaine">ivoirienne</option>
+            <option value="Française">japonnaise</option>
+            <option value="Espagnole">senegalais</option>
+            <option value="Espagnole">congolaise</option>
+            <option value="Espagnole">beninois</option>
+        </select><br><br>
+
+</fieldset>
+<fieldset>        
+    <legend>Coordonnées</legend>
+<label for="Adresse email ">Adresse email :</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="Numéro de téléphone">Numéro de téléphone:</label>
+        <input type="text" id="Numéro de téléphone" name="Numéro de téléphone" required><br><br>
+
+        <label for="Adresse ">Adresse:</label>
+        <input type="text" id="Adresse " name="Adresse " required><br><br>
+</fieldset>
+<fieldset>
+    <legend>Inscription académique</legend>
+
+    <label for="Programme souhaité">Programme souhaité:</label>
+        <select id="Programme souhaité" name="Programme souhaité" required>
+            <option value="Licences">Licences</option>
+            <option value="Informatique">Masters</option>
+        </select><br><br>
+
+   <label for="Niveau d'études">Niveau d'études:</label>
+   <input type="radio" id="L1" name="Niveau d'études" value="Bac+2" required>
+    <label for="L1 ">L1 </label>
+    <input type="radio" id="L2" name="Niveau d'études" value="Bac+3" required>
+    <label for="L2">L2</label>
+    <input type="radio" id="L3" name="Niveau d'études" value="Bac+4" required>
+    <label for="L3">L3</label>
+   
+        
+
+</fieldset>
+<input type="submit" value="Envoyer">
+<input type="reset" value="Annuler">
+    </form>
+</body>
+</html>
